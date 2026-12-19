@@ -1,0 +1,11 @@
+image_id,file,model,diffusers,prompt,negative_prompt,seed,steps,guidance_scale,masked_object,mask_dilate_px,size,date
+100582,generated/halluc_100582.png,stable-diffusion-v1-5/stable-diffusion-inpainting,0.43.0,"a photo of a purple elephant, photorealistic, detailed","blurry, low quality",42,50,7.5,dining table,8,512,2026-12-19
+18575,generated/halluc_18575.png,stable-diffusion-v1-5/stable-diffusion-inpainting,0.43.0,"a photo of a giant pineapple, photorealistic, detailed","blurry, low quality",43,50,7.5,dining table,8,512,2026-12-19
+243867,generated/halluc_243867.png,stable-diffusion-v1-5/stable-diffusion-inpainting,0.43.0,"a photo of a robot with six arms, photorealistic, detailed","blurry, low quality",44,50,7.5,bus,8,512,2026-12-19
+219578,generated/halluc_219578.png,stable-diffusion-v1-5/stable-diffusion-inpainting,0.43.0,"a photo of a cat with two heads, photorealistic, detailed","blurry, low quality",45,50,7.5,couch,8,512,2026-12-19
+198489,generated/halluc_198489.png,stable-diffusion-v1-5/stable-diffusion-inpainting,0.43.0,"a photo of a flock of flamingos, photorealistic, detailed","blurry, low quality",46,50,7.5,umbrella,8,512,2026-12-19
+126110,generated/halluc_126110.png,stable-diffusion-v1-5/stable-diffusion-inpainting,0.43.0,"a photo of a green cow, photorealistic, detailed","blurry, low quality",47,50,7.5,truck,8,512,2026-12-19
+92053,generated/halluc_92053.png,stable-diffusion-v1-5/stable-diffusion-inpainting,0.43.0,"a photo of a medieval knight, photorealistic, detailed","blurry, low quality",48,50,7.5,bowl,8,512,2026-12-19
+493286,generated/halluc_493286.png,stable-diffusion-v1-5/stable-diffusion-inpainting,0.43.0,"a photo of a floating teapot, photorealistic, detailed","blurry, low quality",49,50,7.5,car,8,512,2026-12-19
+76547,generated/halluc_76547.png,stable-diffusion-v1-5/stable-diffusion-inpainting,0.43.0,"a photo of a dragon, photorealistic, detailed","blurry, low quality",50,50,7.5,train,8,512,2026-12-19
+541634,generated/halluc_541634.png,stable-diffusion-v1-5/stable-diffusion-inpainting,0.43.0,"a photo of a person with three arms, photorealistic, detailed","blurry, low quality",51,50,7.5,dining table,8,512,2026-12-19
