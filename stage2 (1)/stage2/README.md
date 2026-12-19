@@ -6,5 +6,5 @@
 - sources/: 10 original images that were modified; originals/: 10 untouched images; generated/: 10 hallucinated images
 - prompts_and_settings.csv: exact prompt, negative prompt, seed, steps, guidance, and model for every generated image
 - analysis_hallucinated.csv / analysis_originals.csv: area percentages and notes
-- Authors: <Hadera Gebru>
-- The exact model, prompt, seed and settings for each generated image are in prompts_and_settings.csv
+- Author: Hadera Gebru
+- The exact model, prompt, seed, and settings for each generated image are in prompts_and_settings.csv
